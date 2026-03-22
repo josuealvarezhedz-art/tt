@@ -1,0 +1,232 @@
+body {
+background-image:  url(img/imj.png);
+color: black;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 22px;
+text-align: justify;
+background-size: cover;
+background-position: center;
+}
+
+.navbar {
+    padding: 0 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.nav-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu {
+    display: flex;
+    justify-content: center;
+    flex: 1;
+}
+
+.logo {
+    margin-left: 150px;
+}
+
+.logo {
+    font-size: 40px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+}
+
+li {
+    list-style: none;
+    display: inline-block;
+}
+
+li a {
+    color: black;
+    font-size: 25px;
+    font-weight: bold;
+    margin-right: 30px;
+    padding: 10px;
+    transition: .3s linear;
+    cursor: pointer;
+    text-align: center;
+
+}
+
+li a:hover {
+    background-color: sandybrown;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+li .active {
+    background-color: sandybrown;
+}
+
+button {
+    background-color: black;
+    transition: .3s linear;
+    margin-left: 10px;
+    padding: 11px;
+    width: 90px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button a {
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+}
+
+button:hover {
+    background-color: sandybrown;
+}
+#titulo {
+    font-family: fantasy;
+    font-size: 50px;
+    text-align: center;
+}
+.informacion-texto {
+    display: flex;
+    gap: 90px;
+    padding: 80px;
+    max-width: 1100px;
+    margin: auto;
+
+}
+.texto {
+    width: 50%;
+    padding: 20px;
+}
+
+.texto h3 {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.texto p {
+    list-style: none;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+.texto ul {
+    list-style: none;
+    padding: 0;
+    white-space: inherit;
+}
+
+.texto li {
+    margin-bottom: 8px;
+    white-space: nowrap;
+}
+.valores {
+    display: flex;
+    align-items: flex-start;
+    gap: 90px;
+    padding: 80px;
+    max-width: 1400px;
+    margin: auto;
+
+}
+.texto {
+    width: 50%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.texto h3 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.texto ol {
+    list-style: none;
+    padding: 0;
+    white-space: inherit;
+}
+
+.texto li {
+    margin-bottom: 8px;
+    white-space: normal;
+}
+.valores-img{
+    width: 450px;
+    margin-top: 140px;
+}
+
+.valores-img img{
+    height: 450px;
+
+}
+.valores-img {
+        border: 3px solid black;
+}
+footer {
+    margin-top: auto;
+    background-color: gray;
+    color: black;
+    padding: 0.2px;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}@media (max-width: 768px){
+
+    body{
+        font-size: 16px;
+        text-align: left;
+    }
+
+    .nav-box{
+        flex-direction: column;
+    }
+
+    .menu{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    li{
+        display: block;
+        margin: 10px 0;
+    }
+
+    .logo{
+        margin-left: 0;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .informacion-texto,
+    .valores{
+        flex-direction: column;
+        padding: 30px;
+        gap: 30px;
+    }
+
+    .texto{
+        width: 100%;
+    }
+
+    .valores-img{
+        width: 100%;
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .valores-img img{
+        width: 80%;
+        height: auto;
+    }
+
+    img{
+        max-width: 100%;
+        height: auto;
+    }
+
+    #titulo{
+        font-size: 30px;
+    }
+}
